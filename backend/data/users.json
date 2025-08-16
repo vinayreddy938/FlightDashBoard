@@ -1,0 +1,58 @@
+[
+  {
+    "id": "user1",
+    "email": "admin@flights.com",
+    "password": "$2b$10$rOzJEHkFnJGvWNZq8.LsXO5Xx8U8k8PX7RGk8.uJd8.S8X8L8u8L8",
+    "name": "Admin User",
+    "role": "admin"
+  },
+  {
+    "id": "user1755276718193",
+    "email": "test@example.com",
+    "password": "$2b$10$rwMwaXxNdlk.cfkuY.k3..LDWUvqzA8gyZ44kz2tq8J6Zule8UkEe",
+    "name": "Test User",
+    "role": "user"
+  },
+  {
+    "id": "user1755276931108",
+    "email": "test2@example.com",
+    "password": "$2b$10$0UisVc6tBbRnuXyYIA/g7.wvZ87HHR.yQUHdtfWiivzCfGdEI1ewm",
+    "name": "Test User",
+    "role": "user"
+  },
+  {
+    "id": "user1755277249740",
+    "email": "test3@example.com",
+    "password": "$2b$10$nZbbZX.aVCz31PzYjuvpheDk6fVXGrwuRHwVuHt0xa.JAedxtMHRS",
+    "name": "Test User",
+    "role": "user"
+  },
+  {
+    "id": "user1755311070962",
+    "email": "vinaykumarreddycse@gmail.com",
+    "password": "$2b$10$IuQI0adOnybXhigiSR8AZOJUhGSxNxtLhOhep3JHUfJW2TIT58cKK",
+    "name": "vinay",
+    "role": "user"
+  },
+  {
+    "id": "user1755311251523",
+    "email": "guptha@gmail.com",
+    "password": "$2b$10$ts51CIDhsdNMdsOoHVFbOuMDhiqUtuAQ/PFVetrzzp/MzI5VDYcku",
+    "name": "guptha",
+    "role": "user"
+  },
+  {
+    "id": "user1755312101824",
+    "email": "gupta@gmail.com",
+    "password": "$2b$10$j.Ijz1QdCjN4XO92zzHWnuenPZbqTuybdf7SRMuyV6TwStx5OvxaS",
+    "name": "gupta",
+    "role": "user"
+  },
+  {
+    "id": "user1755312171215",
+    "email": "binaybrddy@gmail.com",
+    "password": "$2b$10$DMCdicVFcNmZby3u1GOla.RorR8UhbAZVeOso6YrC9Np857aAxBoG",
+    "name": "sravan",
+    "role": "user"
+  }
+]

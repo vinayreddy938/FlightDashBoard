@@ -1,0 +1,10 @@
+.main-container {
+    background-color: rgba(125,211,226,1);
+    color: white;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;           /* row for horizontal, column for vertical */
+    justify-content: center;       /* centers items horizontally */
+    align-items: center;           /* centers items vertically */
+    min-height: 100vh;             /* ensures it takes up full vertical space */
+}
